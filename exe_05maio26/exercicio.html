@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="utf-8">
+        <title>  Cadastro do Seu Pet  </title>
+        <style>
+            label
+        {
+            text-align: center;
+            color: darkolivegreen;
+            
+        }
+        h1
+        {
+            text-align: left;
+            color: darkgreen;
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 40px
+        }
+
+        fieldset
+        {
+            border: 2px solid #ccc;
+            border-radius: 8px;
+            padding: 20px 20px;
+            
+        }
+        legend
+        {
+            font-weight: bold;
+            font-family:'Courier New', Courier, monospace;
+            color: rgb(0, 105, 23);
+        }
+
+        input[type="submit"], 
+        input[type="reset"], 
+        input[type="button"]
+        {
+                            border-radius: 8px;
+                            font-size: 15px;
+                            margin-right: 10px;
+                            padding:5px 10px;
+}
+
+        </style>
+    </head>
+    <body>
+        <h1>Cadastrando seu Pet</h1>
+        <form
+        action="#"
+        enctype="multipart/form-data"
+        method="POST"
+        >
+        <input type="hidden" name="IDDoPet" value="PET-2026"><br>
+        <fieldset>
+            <legend>Identificação básica</legend>
+
+            <label>Qual é o nome do seu pet?</label><br>
+            <input 
+            type="text"
+            maxlength="10"
+            placeholder="Ex: Bond"><br><br><br>
+
+            <label>Insira aqui uma foto do seu Pet:</label><br>
+            <input type="file" name="arq" accept=".heif, .jpg"><br><br>
+
+        </fieldset>
+        <fieldset>
+            <legend>Características e Datas</legend>
+
+            <label> Qual a espécie do seu Pet?</label>
+            <select name="Esp_pet"> 
+                <option value="ch">Cachorro</option>
+                <option value="gt">Gato</option>
+                <option value="px">Peixe</option>
+                <option value="pass">Pássaro</option>
+                <option value="coe">Coelho</option>
+                <option value="hams">Hamster</option>
+            </select><br><br><br>
+               
+            <label> Qual a raça do seu Pet?</label><br>
+            <input list="raças" name="txt_raça">
+            <datalist id="raças">
+                <option value="Labrador">
+                <option value="Caramelo">
+                <option value="Pitbull">
+                <option value="Arara">
+                <option value="Calopsita">
+                <option value="Bulldog">
+                <option value="Pastor-Alemao">
+                <option value="Peixe-palhaço">
+
+            </datalist>
+            <br><br><br>
+            <label> Quando seu Pet nasceu?</label><br>
+            <input type="date" name="dt_nasc" min="2000-01-01">
+            <br><br><br>
+            <label> Qual o horário da próxima refeição do Pet?</label><br>
+            <input type="time" name="hr_refeição">
+            <br><br><br>
+            <label> Semana de vacinação:</label><br>
+            <input type="week" name="vacinação">
+        </fieldset>
+        <fieldset>
+            <legend>Saúde e preferências</legend>
+            <label> Cor predominante:</label><br>
+            <input type="color" name="CorPet" value="#FF8C00">
+            <br><br><br>
+            <label> Nível de energia (1 a 10):</label>
+            <input type="range" name="Energia" min="1" max="10">
+            <br><br><br>
+            <label> Peso (kgs):</label>
+            <input type="number" name="peso" min="1" max="100" >
+            <br><br><br>
+            <label> Castrado?</label><br>
+            <input type="checkbox" id="castrado_nao" name="status_castraçao" value="sim">
+            <label for="castraçao">Sim</label><br>
+            <input type="checkbox" id="castrado_sim" name="status_castraçao" value="nao">
+            <label for="castraçao">Não</label>
+            <br><br><br>
+            <label> Porte do Animal:</label><br>
+            <input type="radio" id="porte_pequeno" name="status_porte" value="pqn">
+            <label for="porte">Pequeno</label><br>
+            <input type="radio" id="porte_medio" name="status_porte" value="medio">
+            <label for="porte">Médio</label><br>
+            <input type="radio" id="porte_grande" name="status_porte" value="grn">
+            <label for="porte">Grande</label><br>
+
+        </fieldset>
+        <fieldset>
+            <legend>Contato e segurança</legend>
+            <label> Email do responsável:</label><br>
+            <input type="email" name="user_mail" required>
+            <br><br><br>
+            <label> Telefone de contato:</label><br>
+            <input type="tel" name="user_tel" pattern="[0-9]{11}">
+            <br><br><br>
+            <label> Link do perfil no Instagram:</label><br>
+            <input type="url" name="instagram" placeholder="https//......">
+            <br><br><br>
+            <label> Senha de alteração</label><br>
+            <input type="password" name="psw_user">
+        </fieldset><br><br>
+        <input type="submit" value="Cadastrar Pet" >
+        <input type="reset"  value="Limpar Formulario" >
+        <input type="button" value="Ver Termos de Uso" >
+    </body>
+</html>
